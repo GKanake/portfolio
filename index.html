@@ -8,378 +8,269 @@
   <meta name="keywords" content="Geospatial Engineer, GIS, Remote Sensing, Land Surveyor, Nairobi, Kenya">
   <meta name="author" content="Geoffrey Kanake Gathuri">
   <title>Geoffrey Kanake | Geospatial Engineer</title>
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <meta name="version" content="20261203-03">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🗺️</text></svg>">
+
+  <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="styles.css?v=20261203-03">
 </head>
 <body>
+  <!-- Fixed Header -->
+  <header class="fixed-header" id="header">
+    <div class="header-inner">
+      <a href="#home" class="logo">
+        <i class="fas fa-globe logo-icon"></i>
+        Geoffrey Kanake
+      </a>
 
-  <!-- Mobile Menu Toggle -->
-  <div id="menu" class="fas fa-bars" aria-label="Toggle navigation"></div>
+      <nav class="main-nav" id="mainNav">
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#education">Education</a></li>
+          <li><a href="#portfolio">Portfolio</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
 
-  <!-- Header / Sidebar -->
-  <header>
-    <div class="user">
-      <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305992/potrait_dtf7yc.jpg" alt="Geoffrey Kanake portrait">
-      <h3 class="name">Geoffrey Kanake</h3>
-      <p class="post">Geospatial Engineer</p>
-      <div class="social-links">
-        <a href="mailto:ggeoffreykanake@gmail.com" aria-label="Email"><i class="fas fa-envelope"></i></a>
-        <a href="https://github.com/gkanake" target="_blank" aria-label="GitHub"><i class="fab fa-github"></i></a>
-        <a href="https://linkedin.com/in/geoffrey-kanake-b52663234" target="_blank" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
-      </div>
-    </div>
-    <nav class="navbar">
-      <ul>
-        <li><a href="#home" class="nav-link active">Home</a></li>
-        <li><a href="#about" class="nav-link">About me</a></li>
-        <li><a href="#education" class="nav-link">Profession</a></li>
-        <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
-        <li><a href="#contact" class="nav-link">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <!-- Main Content -->
-  <main>
-    <!-- Home Section -->
-    <section class="home" id="home">
-      <div class="home-content reveal">
-        <h3>Hello There!</h3>
-        <h1>I'm <span class="highlight">Geoffrey Kanake</span></h1>
-        <p class="tagline">Unleashing the power of spatial intelligence: where data and maps converge, one data point at a time.</p>
-        <a href="#about" class="btn btn-primary">
-          <span>About me</span>
-          <i class="fas fa-user"></i>
-        </a>
-      </div>
-      <div class="scroll-indicator">
+      <div class="nav-toggle" id="navToggle">
+        <span></span>
+        <span></span>
         <span></span>
       </div>
-    </section>
-
-    <!-- About Section -->
-    <section class="about" id="about">
-      <h1 class="heading">About <span>me</span></h1>
-      <div class="row">
-        <div class="info reveal-left">
-          <div class="info-card">
-            <h3><span class="label">Name:</span> Geoffrey Kanake Gathuri</h3>
-            <h3><span class="label">Career:</span> Geospatial Engineer (Land Surveyor, GIS Specialist, Remote Sensing Specialist, Web Developer)</h3>
-            <h3><span class="label">Language:</span> English, Swahili</h3>
-          </div>
-        </div>
-        <div class="counter reveal-right">
-          <div class="box">
-            <span class="box-icon"><i class="fas fa-briefcase"></i></span>
-            <span class="box-title">KeRRA</span>
-            <h3>Engineering Surveyor, June 2026 to present</h3>
-          </div>
-          <div class="box">
-            <span class="box-icon"><i class="fas fa-briefcase"></i></span>
-            <span class="box-title">R.B.C</span>
-            <h3>Engineering Surveyor, September 2023 to July 2026</h3>
-          </div>
-          <div class="box">
-            <span class="box-icon"><i class="fas fa-graduation-cap"></i></span>
-            <span class="box-title">T.U.K, 2023</span>
-            <h3>Bachelor of Engineering Geospatial Engineering, Second-class Upper Division</h3>
-          </div>
-          <div class="box">
-            <span class="box-icon"><i class="fas fa-certificate"></i></span>
-            <span class="box-title">Esri MOOC</span>
-            <h3>Spatial Data Science, GIS for Climate Action, Transforming AEC projects with GIS and BIM</h3>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Education / Profession Section -->
-    <section class="education" id="education">
-      <h1 class="heading">My <span>Profession</span></h1>
-      <div class="timeline">
-        <div class="timeline-item reveal">
-          <div class="timeline-icon"><i class="fas fa-briefcase"></i></div>
-          <div class="timeline-content">
-            <span class="year">2026</span>
-            <h3>Engineering Surveyor</h3>
-            <p>Kenya Rural Roads Authority,Mikinduri, Meru</p>
-          </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-icon"><i class="fas fa-briefcase"></i></div>
-          <div class="timeline-content">
-            <span class="year">2025</span>
-            <h3>Engineering Surveyor</h3>
-            <p>Realtime Builders & Contractors, Meru</p>
-          </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-icon"><i class="fas fa-briefcase"></i></div>
-          <div class="timeline-content">
-            <span class="year">2024</span>
-            <h3>Engineering Surveyor</h3>
-            <p>Realtime Builders & Contractors, Meru</p>
-          </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-icon"><i class="fas fa-graduation-cap"></i></div>
-          <div class="timeline-content">
-            <span class="year">2023</span>
-            <h3>B.Eng Geospatial Engineering</h3>
-            <p>Technical University, Bachelor's Degree Geospatial Engineering</p>
-          </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-icon"><i class="fas fa-laptop-code"></i></div>
-          <div class="timeline-content">
-            <span class="year">2017</span>
-            <h3>Computer Studies</h3>
-            <p>Karatina Institute of Technology — Certificate in Computer Studies</p>
-          </div>
-        </div>
-        <div class="timeline-item reveal">
-          <div class="timeline-icon"><i class="fas fa-school"></i></div>
-          <div class="timeline-content">
-            <span class="year">2016</span>
-            <h3>KNEC KCSE National Examination</h3>
-            <p>Murang'a High School — Graduated with an A-</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Portfolio Section -->
-    <section class="portfolio" id="portfolio">
-      <h1 class="heading">My <span>Portfolio</span></h1>
-      
-      <!-- Web Maps -->
-      <div class="webmaps">
-        <div class="webmap-item reveal">
-          <p class="description">Network Analysis: Shortest walking distance route Map, Nairobi</p>
-          <div class="iframe-container">
-            <iframe src="https://gkanake.github.io/Route-Network-Analysis/" title="Route Network Analysis" loading="lazy"></iframe>
-          </div>
-        </div>
-        <div class="webmap-item reveal">
-          <p class="description">Interactive WebMap: 3D-Interactive-Population-Density-Map, Kenya</p>
-          <div class="iframe-container">
-            <iframe src="https://gkanake.github.io/3D-Interactive-Population-Density-Map/" title="3D Population Density Map" loading="lazy"></iframe>
-          </div>
-        </div>
-        <div class="webmap-item reveal">
-          <p class="description">StoryMap: The Changing Waters of Ruko Conservancy, Kenya</p>
-          <div class="iframe-container">
-            <iframe src="https://arcg.is/1OHWGe0" title="Ruko Conservancy StoryMap" loading="lazy"></iframe>
-          </div>
-        </div>
-        <div class="webmap-item reveal">
-          <p class="description">StoryMap: Tana River County SAR Sentinel-1 Flood Susceptibility Mapping</p>
-          <div class="iframe-container">
-            <iframe src="https://arcg.is/1C9TS00" title="Tana River Flood Mapping" loading="lazy"></iframe>
-          </div>
-        </div>
-      </div>
-
-      <!-- Image Gallery -->
-      <div class="gallery">
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Olmo Earth Machine Learning - Wetland Delineation, June 2026</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305889/Graphical_abstract_u7245i.png" alt="Olmo Earth Machine Learning" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>40 Year Hourly Rainfall Intensity Analysis, June 2026</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305876/00_combined_analysis_hce31p.png" alt="40 Year Hourly Rainfall Intensity Analysis" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Automating NDVI-Based Crop Health Monitoring, November 2025</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305908/Flowchart_hegzhd.png" alt="Automating NDVI-Based" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Next Einstein Forum (NEF): SDGs Progress Report 2024, Kenya</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305910/output_SDGs_Tagged_sno9ab.png" alt="SDGs Progress Report 2024" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>MODIS Data Visualization 2023, Kenya</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305938/combined_MDIS_grid_2560_zwowtu.png" alt="Modis Data Visualization 2023, Kenya" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Spatial Art: Nairobi 3D Buildings</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305976/output_3d_NRB_buildings_hkerna.png" alt="Nairobi 3D Buildings" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>3D Land Use Land Cover 2023, Kenya</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305894/resized_3d_kenya_land_cover_final_with_author_b7wthf.png" alt="Kenya 3D Land Cover" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Tithonia Diversifolia Distribution Map. Nyeri Central, Kenya</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786307613/output_Coordinates_Map_rjwmvh.png" alt="Tithonia Diversifolia Distribution Map." class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Bivariate Mapping: Precipitation and Temperature, Kenya</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305892/resized_KE_Temp_PPT_2560_nzof5m.png" alt="Kenya Precipitation and Temperature" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>A Decade of Lake Region Economic Bloc (LREB) Report, 2024</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="LREB_All_animation_1920.gif" alt="LREB Report" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>The Changing Waters of Ruko Conservancy (2017–2024)</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="Ruko_outputs_PP1.gif" alt="Ruko Conservancy Waters" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Monitoring Vegetation Induced Road Obstruction Using GIS</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305906/Monitoring_Vegetation_Induced_Road_Obstruction_Project_Methodology_r5tfjc.png" alt="Vegetation Road Obstruction" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Spatial Analysis in R: Precipitation Timeseries</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305884/Precipitation_1000dpi_gradient_ehpip5.png" alt="Precipitation Analysis" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Spatial Analysis in R: Precipitation vs Vegetation Correlation</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305888/classified-areas-precipitation_Trend_b4lrca.png" alt="Precipitation Vegetation Correlation" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>WebMap: Vegetation Induced Road Obstruction Priority Map</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305909/WebMap_l7b6hz.png" alt="Road Obstruction Priority Map" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Survey: 7 Acres Land Subdivision in Civil 3D</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305878/CAD_Land_Subdivision_b2jlqm.png" alt="CAD Land Subdivision" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Engineering Survey: Olenguruone Road Mapping & Parcel Digitization</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305920/Topographic_Survey_lvxefl.png" alt="Topographic Survey" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>CAD RIM Digitization</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305939/CAD_RIM_Digitization_srohnj.png" alt="CAD RIM Digitization" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>SAR RADAR Data Analysis: Flooded Areas in Tana Delta</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305885/RADAR_data_luxcoo.png" alt="SAR RADAR Flooding" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>ESA SNAP Model Builder: Sentinel-1 SAR Pre-processing</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305874/RADAR_data_Preprocessing_prszqu.png" alt="SAR Preprocessing" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Geoprocessing Automation with ArcMap Model Builder</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305895/Geoprocessing-Automation_ibxw5g.png" alt="Geoprocessing Automation" class="expandable-image" loading="lazy">
-        </div>
-        <div class="gallery-item reveal">
-          <div class="gallery-overlay">
-            <p>Spatial Analysis: Secondary Schools Service Reach in Dagoretti North</p>
-            <span class="zoom-icon"><i class="fas fa-expand"></i></span>
-          </div>
-          <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305897/Spatial-Analysis-Schools_Serving_Area_z1ggou.png" alt="Schools Service Area" class="expandable-image" loading="lazy">
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section class="contact" id="contact">
-      <h1 class="heading">Contact <span>me</span></h1>
-      <div class="row">
-        <div class="content reveal-left">
-          <h3 class="title">Contact Info</h3>
-          <div class="info">
-            <h4><i class="fas fa-envelope"></i> ggeoffreykanake@gmail.com</h4>
-            <h3><i class="fas fa-phone"></i> +254 714 189 145</h3>
-            <h3><i class="fas fa-map-marker-alt"></i>  Kenya</h3>
-          </div>
-          <div class="social-links-large">
-            <a href="mailto:ggeoffreykanake@gmail.com" class="social-btn"><i class="fas fa-envelope"></i> Email Me</a> 
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <footer>
-      <p>&copy; 2026 Geoffrey Kanake.</p>
-      <a href="#home" class="back-to-top" aria-label="Back to top"><i class="fas fa-arrow-up"></i></a>
-    </footer>
-  </main>
-
-  <!-- Image Modal -->
-  <div id="imageModal" class="modal">
-    <div class="modal-backdrop"></div>
-    <span class="close" aria-label="Close modal">&times;</span>
-    <div class="modal-content-wrapper">
-      <img class="modal-content" id="modalImg" alt="Expanded view">
-      <p class="modal-caption"></p>
     </div>
-  </div>
+  </header>
 
-  <!-- Scripts -->
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
-  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery.panzoom/3.2.2/jquery.panzoom.min.js"></script>
-  <script src="script.js"></script>
+  <!-- Hero Section -->
+  <section class="hero" id="home">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <div class="hero-badge"><i class="fas fa-award"></i> Spatial Intelligence</div>
+      <h1>I'm <span class="highlight">Geoffrey Kanake</span></h1>
+      <p class="tagline">Unleashing the power of spatial intelligence: where data and maps converge, one data point at a time.</p>
+      <div class="hero-actions">
+        <a href="#about" class="btn-primary">About Me</a>
+        <a href="#portfolio" class="btn">Portfolio</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <div class="section-header">
+      <h2>About <span>me</span></h2>
+      <p>Geospatial Engineer passionate about creating intelligent mapping solutions and data-driven insights.</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-image reveal">
+        <img src="https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305992/potrait_dtf7yc.jpg" alt="Geoffrey Kanake portrait" loading="lazy">
+      </div>
+      <div class="about-content reveal reveal-delay-1">
+        <div class="hero-badge"><i class="fas fa-award"></i> Spatial Intelligence</div>
+        <h3>Geoffrey Kanake Gathuri</h3>
+        <p class="subtitle">Geospatial Engineer | Land Surveyor | GIS Specialist | Remote Sensing Expert | Web Developer</p>
+
+        <div class="about-stats">
+          <div class="about-stat">
+            <div class="number">6+</div>
+            <div class="label">Years Experience</div>
+          </div>
+          <div class="about-stat">
+            <div class="number">15+</div>
+            <div class="label">Projects Delivered</div>
+          </div>
+          <div class="about-stat">
+            <div class="number">3</div>
+            <div class="label">Countries</div>
+          </div>
+          <div class="about-stat">
+            <div class="number">1</div>
+            <div class="label">Career Focus</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education/Timeline Section -->
+  <section class="education" id="education">
+    <div class="section-header">
+      <h2>My <span>Profession</span></h2>
+      <p>Timeline of education and career milestones</p>
+    </div>
+    <div class="timeline reveal">
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Engineering Surveyor</h3>
+          <span class="year">2026 - Present</span>
+          <p>Kenya Rural Roads Authority, Mikinduri, Meru</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Engineering Surveyor</h3>
+          <span class="year">2023 - 2026</span>
+          <p>Realtime Builders & Contractors, Meru</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Engineering Surveyor</h3>
+          <span class="year">2024</span>
+          <p>Realtime Builders & Contractors, Meru</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>B.Eng Geospatial Engineering</h3>
+          <span class="year">2023</span>
+          <p>Technical University, Bachelor's Degree Geospatial Engineering</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Computer Studies</h3>
+          <span class="year">2017</span>
+          <p>Karatina Institute of Technology — Certificate in Computer Studies</p>
+        </div>
+      </div>
+      <div class="timeline-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>KNEC KCSE National Examination</h3>
+          <span class="year">2016</span>
+          <p>Murang'a High School — Graduated with an A-</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Portfolio Section -->
+  <section class="portfolio" id="portfolio">
+    <div class="section-header">
+      <h2>My <span>Portfolio</span></h2>
+      <p>Selected geospatial and web development projects</p>
+    </div>
+    <div class="portfolio-filters reveal">
+      <button class="filter-btn active" data-filter="all">All Projects</button>
+      <button class="filter-btn" data-filter="webmaps">Web Maps</button>
+      <button class="filter-btn" data-filter="gis">GIS Analysis</button>
+      <button class="filter-btn" data-filter="mapping">Mapping</button>
+    </div>
+    <div class="portfolio-grid" id="portfolioGrid">
+      <!-- ArcGIS StoryMaps directly in HTML -->
+      <div class="portfolio-item reveal" data-category="webmaps">
+        <div class="portfolio-image portfolio-embed">
+          <iframe src="https://arcg.is/1OHWGe0" title="Ruko Conservancy StoryMap" loading="lazy"></iframe>
+        </div>
+        <div class="portfolio-info">
+          <h3><a href="https://arcg.is/1OHWGe0" target="_blank" rel="noopener">StoryMap: The Changing Waters of Ruko Conservancy, Kenya</a></h3>
+          <span class="category">webmaps</span>
+        </div>
+      </div>
+
+      <div class="portfolio-item reveal" data-category="webmaps">
+        <div class="portfolio-image portfolio-embed">
+          <iframe src="https://arcg.is/1C9TS00" title="Tana River Flood Mapping" loading="lazy"></iframe>
+        </div>
+        <div class="portfolio-info">
+          <h3><a href="https://arcg.is/1C9TS00" target="_blank" rel="noopener">StoryMap: Tana River County SAR Sentinel-1 Flood Susceptibility Mapping</a></h3>
+          <span class="category">webmaps</span>
+        </div>
+      </div>
+
+      <!-- Remaining portfolio items populated by JavaScript -->
+      <div id="portfolioDebug" style="grid-column: 1/-1; text-align: center; padding: 2rem; color: var(--text-muted); font-size: 1.6rem;">
+        Loading projects... (v20261203-03)
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <div class="section-header">
+      <h2>Contact <span>me</span></h2>
+      <p>Let's discuss your next project</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info reveal">
+        <h2>Get in <span>Touch</span></h2>
+        <p>Ready to collaborate on your next geospatial project? I'm available for freelance work, consulting, or full-time opportunities.</p>
+
+        <div class="contact-details">
+          <div class="contact-item">
+            <i class="fas fa-envelope"></i>
+            <span>ggeoffreykanake@gmail.com</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-phone"></i>
+            <span>+254 714 189 145</span>
+          </div>
+          <div class="contact-item">
+            <i class="fas fa-map-marker-alt"></i>
+            <span>Kenya</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form reveal reveal-delay-1">
+        <h3>Send me a message</h3>
+        <form id="contactForm">
+          <div class="form-group">
+            <label for="name">Full Name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="email">Email Address</label>
+            <input type="email" id="email" name="email" placeholder="your.email@example.com" required>
+          </div>
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project inquiry" required>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell me about your project..."></textarea>
+          </div>
+          <button type="submit" class="submit-btn">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <p class="copyright">&copy; 2026 Geoffrey Kanake. All rights reserved.</p>
+      <div class="social-links">
+        <a href="mailto:ggeoffreykanake@gmail.com" aria-label="Email">
+          <i class="fas fa-envelope"></i>
+        </a>
+        <a href="https://github.com/gkanake" target="_blank" aria-label="GitHub">
+          <i class="fab fa-github"></i>
+        </a>
+        <a href="https://linkedin.com/in/geoffrey-kanake-b52663234" target="_blank" aria-label="LinkedIn">
+          <i class="fab fa-linkedin-in"></i>
+        </a>
+      </div>
+      <p class="built-with">Built with spatial intelligence and modern web technologies.</p>
+    </div>
+  </footer>
+
+  <!-- Custom Scripts -->
+  <script src="script.js?v=20261203-03"></script>
 </body>
 </html>
