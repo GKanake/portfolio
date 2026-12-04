@@ -101,6 +101,30 @@ const portfolioItemsData = [
     link: 'https://gkanake.github.io/3D-Interactive-Population-Density-Map/'
   },
   {
+    id: 'kenya-dggs-comparison',
+    category: 'gis',
+    title: 'Kenya Terrain Elevation Across OGC Discrete Global Grid Systems (DGGS)',
+    image: 'https://res.cloudinary.com/dh6o0qfv3/image/upload/v1796342433/kenya_dgggs_jenks6_comparison_fxm64j.jpg',
+    description: 'Comparison of ISEA9R, IVEA9R, RTEA9R, rHEALPix, and H3 DGGS grids using Copernicus 30m DEM (Natural Breaks)',
+    link: '#'
+  },
+  {
+    id: 'lulc-classification-2015-2025',
+    category: 'gis',
+    title: 'Multi-Temporal Land Use / Land Cover Classification (2015–2025)',
+    image: 'https://res.cloudinary.com/dh6o0qfv3/image/upload/v1796342156/LULC_Classification_Maps_jhatqu.png',
+    description: 'Decadal LULC change detection and area statistics (2015, 2020, and 2025) in UTM Zone 36N',
+    link: '#'
+  },
+  {
+    id: 'kenya-slope-gradient',
+    category: 'gis',
+    title: 'Terrain Analysis: Kenya Slope Gradient Map',
+    image: 'https://res.cloudinary.com/dh6o0qfv3/image/upload/v1796342151/map_slope_ymkxt1.png',
+    description: 'Nationwide slope angle analysis (in degrees) derived from Copernicus 30m DEM in UTM Zone 37N',
+    link: '#'
+  },
+  {
     id: 'olmo-earth',
     category: 'gis',
     title: 'Olmo Earth Machine Learning - Wetland Delineation, June 2026',
@@ -138,6 +162,22 @@ const portfolioItemsData = [
     title: 'MODIS Data Visualization 2023, Kenya',
     image: 'https://res.cloudinary.com/dh6o0qfv3/image/upload/v1786305938/combined_MDIS_grid_2560_zwowtu.png',
     description: 'MODIS Data Visualization 2023, Kenya',
+    link: '#'
+  },
+  {
+    id: 'route-survey-isinya-kihunguro',
+    category: 'mapping',
+    title: 'Route Survey Map: Isinya to Kihunguro Corridor (~75 km)',
+    image: 'https://res.cloudinary.com/dh6o0qfv3/image/upload/v1796342159/Route_3_Map_layout_t4v95w.png',
+    description: 'Engineering route survey with chainages (0+000 to 74+927), bridges, overpasses, and major junctions',
+    link: '#'
+  },
+  {
+    id: 'animated-wind-flow-kenya',
+    category: 'mapping',
+    title: 'Animated Wind Flow Over Kenya (ERA5 10m Winds)',
+    image: 'wind_flow_kenya_hi.gif',
+    description: 'Streamline visualization of Copernicus ERA5 10m wind speeds and circulation patterns across Kenya',
     link: '#'
   },
   {
@@ -282,7 +322,7 @@ portfolioItemsData.forEach((item, index) => {
         <h3><a href="${item.link}" target="_blank" rel="noopener">${item.title}</a></h3>
         <span class="category">${item.category}</span>
       </div>
-    `; 
+    `;
   } else {
     // Link the whole card to the project when a real URL exists
     const cardTag = item.link && item.link !== '#'
